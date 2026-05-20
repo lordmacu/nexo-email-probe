@@ -15,7 +15,7 @@
 
 [package]
 name        = "nexo-email-probe"
-version     = "0.1.0"
+version     = "0.1.1"
 description = "IMAP/SMTP probe + provider hints + SPF/DKIM alignment check, framework-agnostic."
 edition     = "2021"
 license     = "MIT OR Apache-2.0"
@@ -60,10 +60,8 @@ rustls-native-certs = "0.7"
 secrecy      = "0.8"
 socket2      = "0.5"
 
-# Auth primitives shared with nexo-plugin-email + nexo-daemon.
-# Path-dep interim until nexo-auth publishes the matching
-# version to crates.io.
-nexo-auth    = { version = "0.1.5", path = "../proyecto/crates/auth" }
+# Phase 81.20.x F-portable — auth primitives from crates.io only.
+nexo-auth    = "0.1.8"
 
 [dev-dependencies]
 tokio       = { version = "1", features = ["test-util", "macros", "rt-multi-thread"] }
